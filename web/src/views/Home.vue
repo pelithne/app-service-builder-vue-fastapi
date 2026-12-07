@@ -63,8 +63,8 @@ onBeforeUnmount(() => controller.abort())
     </header>
     <div class="sample-content">
     <div class="ecosystem-logo"><img src="/brand/vue.svg" alt="Vue" width="52" height="52"><span>+</span><img class="wordmark" src="/brand/fastapi.svg" alt="FastAPI" width="124" height="52"></div>
-    <p class="eyebrow">App Service Builder!!! / Vue + FastAPI!!!</p>
-    <h1>Vue and FastAPI are running!!!</h1>
+    <p class="eyebrow">App Service Builder / Vue + FastAPI</p>
+    <h1>Vue and FastAPI are running</h1>
     <p>The static Vue frontend and FastAPI backend share one public hostname.</p>
 
     <section class="api-card" :data-state="apiState.status" aria-live="polite">
